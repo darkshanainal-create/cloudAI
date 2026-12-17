@@ -7,3 +7,4 @@ SpeechRecognition>=3.10
 streamlit-mic-recorder>=0.0.8
 gTTS>=2.5
 streamlit-geolocation>=0.0.10
+Fix dotenv dependency
