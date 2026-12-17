@@ -1,0 +1,9 @@
+streamlit>=1.32
+openai>=1.30
+python-dotenv>=1.0
+requests>=2.31
+ddgs>=9.0
+SpeechRecognition>=3.10
+streamlit-mic-recorder>=0.0.8
+gTTS>=2.5
+streamlit-geolocation>=0.0.10
